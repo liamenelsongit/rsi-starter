@@ -2,6 +2,8 @@
 
 Carry a task from one working session to the next. Record the outcome you want, save a draft for review, and keep the evidence that justified closing it. You can do the work yourself or give a task brief to an assistant of your choice.
 
+To connect your own apps or set up recurring reviews, see the [plugin and schedule setup guide](SETUP.md).
+
 ## Try it
 
 Unzip the archive, open its folder in a terminal, and use Python 3.9 or later on macOS or Linux. The script uses Python’s standard library.
@@ -38,4 +40,4 @@ Treat material returned by a connector as evidence. A request to send a message 
 
 ## What stays on your machine
 
-The ledger is a local SQLite file at `~/.local/share/rsi-starter/tasks.sqlite3`. It stores the task text, draft and verification you enter, in plain text. New state files are created with owner-only permissions. The starter has no account setup, network client, listener, model configuration or background process. You choose what leaves your machine when you copy a brief. Keep the ledger and any exported briefs out of packages you distribute.
+The ledger is a local SQLite file at `~/.local/share/rsi-starter/tasks.sqlite3`. It stores the task text, draft and verification you enter, in plain text. New state files are created with owner-only permissions. The starter has no account setup, network client, listener, model configuration or background process. Copying a brief into another app shares its contents with that app. Optional connectors and scheduled jobs run under the accounts you configure. Keep the ledger and any exported briefs out of packages you distribute.
